@@ -1,0 +1,851 @@
+{
+    "descrizione": "Fuel Surcharge Papagni per mese di fatturazione (%). Generato da bin/fuel-surcharge.php.",
+    "valori": {
+        "2011-04": {
+            "value": 1.51,
+            "origin": "pubblicato"
+        },
+        "2011-05": {
+            "value": 3.04,
+            "origin": "pubblicato"
+        },
+        "2011-06": {
+            "value": 3.77,
+            "origin": "pubblicato"
+        },
+        "2011-07": {
+            "value": 3.19,
+            "origin": "pubblicato"
+        },
+        "2011-08": {
+            "value": 2.71,
+            "origin": "pubblicato"
+        },
+        "2011-09": {
+            "value": 3.71,
+            "origin": "pubblicato"
+        },
+        "2011-10": {
+            "value": 4.07,
+            "origin": "pubblicato"
+        },
+        "2011-11": {
+            "value": 4.19,
+            "origin": "pubblicato"
+        },
+        "2011-12": {
+            "value": 4.61,
+            "origin": "pubblicato"
+        },
+        "2012-01": {
+            "value": 5.28,
+            "origin": "pubblicato"
+        },
+        "2012-02": {
+            "value": 7.54,
+            "origin": "pubblicato"
+        },
+        "2012-03": {
+            "value": 9.0,
+            "origin": "pubblicato"
+        },
+        "2012-04": {
+            "value": 9.48,
+            "origin": "pubblicato"
+        },
+        "2012-05": {
+            "value": 10.22,
+            "origin": "pubblicato"
+        },
+        "2012-06": {
+            "value": 10.46,
+            "origin": "pubblicato"
+        },
+        "2012-07": {
+            "value": 9.72,
+            "origin": "pubblicato"
+        },
+        "2012-08": {
+            "value": 8.65,
+            "origin": "pubblicato"
+        },
+        "2012-09": {
+            "value": 8.41,
+            "origin": "pubblicato"
+        },
+        "2012-10": {
+            "value": 10.04,
+            "origin": "pubblicato"
+        },
+        "2012-11": {
+            "value": 11.14,
+            "origin": "pubblicato"
+        },
+        "2012-12": {
+            "value": 10.71,
+            "origin": "calcolato",
+            "diesel_price": 1.7456500000000001,
+            "price_month": "2012-10",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2013-01": {
+            "value": 9.95,
+            "origin": "pubblicato"
+        },
+        "2013-02": {
+            "value": 9.67,
+            "origin": "pubblicato"
+        },
+        "2013-03": {
+            "value": 9.52,
+            "origin": "pubblicato"
+        },
+        "2013-04": {
+            "value": 9.64,
+            "origin": "pubblicato"
+        },
+        "2013-05": {
+            "value": 9.52,
+            "origin": "pubblicato"
+        },
+        "2013-06": {
+            "value": 8.51,
+            "origin": "pubblicato"
+        },
+        "2013-07": {
+            "value": 7.6,
+            "origin": "pubblicato"
+        },
+        "2013-08": {
+            "value": 7.93,
+            "origin": "pubblicato"
+        },
+        "2013-09": {
+            "value": 8.34,
+            "origin": "pubblicato"
+        },
+        "2013-10": {
+            "value": 8.67,
+            "origin": "pubblicato"
+        },
+        "2013-11": {
+            "value": 9.1,
+            "origin": "pubblicato"
+        },
+        "2013-12": {
+            "value": 8.7,
+            "origin": "pubblicato"
+        },
+        "2014-01": {
+            "value": 8.17,
+            "origin": "pubblicato"
+        },
+        "2014-02": {
+            "value": 8.63,
+            "origin": "pubblicato"
+        },
+        "2014-03": {
+            "value": 8.47,
+            "origin": "pubblicato"
+        },
+        "2014-04": {
+            "value": 8.2,
+            "origin": "pubblicato"
+        },
+        "2014-05": {
+            "value": 8.05,
+            "origin": "pubblicato"
+        },
+        "2014-06": {
+            "value": 7.98,
+            "origin": "pubblicato"
+        },
+        "2014-07": {
+            "value": 8.03,
+            "origin": "pubblicato"
+        },
+        "2014-08": {
+            "value": 8.06,
+            "origin": "pubblicato"
+        },
+        "2014-09": {
+            "value": 8.15,
+            "origin": "pubblicato"
+        },
+        "2014-10": {
+            "value": 7.82,
+            "origin": "pubblicato"
+        },
+        "2014-11": {
+            "value": 7.66,
+            "origin": "pubblicato"
+        },
+        "2014-12": {
+            "value": 7.16,
+            "origin": "pubblicato"
+        },
+        "2015-01": {
+            "value": 6.23,
+            "origin": "pubblicato"
+        },
+        "2015-02": {
+            "value": 4.83,
+            "origin": "pubblicato"
+        },
+        "2015-03": {
+            "value": 2.36,
+            "origin": "pubblicato"
+        },
+        "2015-04": {
+            "value": 2.66,
+            "origin": "pubblicato"
+        },
+        "2015-05": {
+            "value": 4.1,
+            "origin": "pubblicato"
+        },
+        "2015-06": {
+            "value": 3.76,
+            "origin": "pubblicato"
+        },
+        "2015-07": {
+            "value": 4.52,
+            "origin": "pubblicato"
+        },
+        "2015-08": {
+            "value": 4.46,
+            "origin": "pubblicato"
+        },
+        "2015-09": {
+            "value": 3.85,
+            "origin": "pubblicato"
+        },
+        "2015-10": {
+            "value": 2.62,
+            "origin": "pubblicato"
+        },
+        "2015-11": {
+            "value": 1.72,
+            "origin": "pubblicato"
+        },
+        "2015-12": {
+            "value": 1.45,
+            "origin": "pubblicato"
+        },
+        "2016-01": {
+            "value": 1.26,
+            "origin": "pubblicato"
+        },
+        "2016-02": {
+            "value": 0.52,
+            "origin": "pubblicato"
+        },
+        "2016-03": {
+            "value": 0.52,
+            "origin": "pubblicato"
+        },
+        "2016-04": {
+            "value": 0.0,
+            "origin": "pubblicato"
+        },
+        "2016-05": {
+            "value": 0.0,
+            "origin": "pubblicato"
+        },
+        "2016-06": {
+            "value": 0.0,
+            "origin": "pubblicato"
+        },
+        "2016-07": {
+            "value": 0.0,
+            "origin": "pubblicato"
+        },
+        "2016-08": {
+            "value": 0.76,
+            "origin": "calcolato",
+            "diesel_price": 1.31902,
+            "price_month": "2016-06",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2016-09": {
+            "value": 0.47,
+            "origin": "calcolato",
+            "diesel_price": 1.30653,
+            "price_month": "2016-07",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2016-10": {
+            "value": 0.04,
+            "origin": "calcolato",
+            "diesel_price": 1.28819,
+            "price_month": "2016-08",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2016-11": {
+            "value": 0.33,
+            "origin": "calcolato",
+            "diesel_price": 1.30044,
+            "price_month": "2016-09",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2016-12": {
+            "value": 0.81,
+            "origin": "calcolato",
+            "diesel_price": 1.32099,
+            "price_month": "2016-10",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2017-01": {
+            "value": 0.95,
+            "origin": "calcolato",
+            "diesel_price": 1.3271600000000001,
+            "price_month": "2016-11",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2017-02": {
+            "value": 1.53,
+            "origin": "pubblicato"
+        },
+        "2017-03": {
+            "value": 2.46,
+            "origin": "pubblicato"
+        },
+        "2017-04": {
+            "value": 2.64,
+            "origin": "pubblicato"
+        },
+        "2017-05": {
+            "value": 2.51,
+            "origin": "pubblicato"
+        },
+        "2017-06": {
+            "value": 2.73,
+            "origin": "pubblicato"
+        },
+        "2017-07": {
+            "value": 2.18,
+            "origin": "pubblicato"
+        },
+        "2017-08": {
+            "value": 1.53,
+            "origin": "pubblicato"
+        },
+        "2017-09": {
+            "value": 1.21,
+            "origin": "pubblicato"
+        },
+        "2017-10": {
+            "value": 1.58,
+            "origin": "pubblicato"
+        },
+        "2017-11": {
+            "value": 2.03,
+            "origin": "pubblicato"
+        },
+        "2017-12": {
+            "value": 2.36,
+            "origin": "pubblicato"
+        },
+        "2018-01": {
+            "value": 2.96,
+            "origin": "pubblicato"
+        },
+        "2018-02": {
+            "value": 3.14,
+            "origin": "pubblicato"
+        },
+        "2018-03": {
+            "value": 3.66,
+            "origin": "pubblicato"
+        },
+        "2018-04": {
+            "value": 3.38,
+            "origin": "pubblicato"
+        },
+        "2018-05": {
+            "value": 3.2,
+            "origin": "pubblicato"
+        },
+        "2018-06": {
+            "value": 3.74,
+            "origin": "pubblicato"
+        },
+        "2018-07": {
+            "value": 5.0,
+            "origin": "pubblicato"
+        },
+        "2018-08": {
+            "value": 5.48,
+            "origin": "pubblicato"
+        },
+        "2018-09": {
+            "value": 5.19,
+            "origin": "pubblicato"
+        },
+        "2018-10": {
+            "value": 5.15,
+            "origin": "pubblicato"
+        },
+        "2018-11": {
+            "value": 5.57,
+            "origin": "pubblicato"
+        },
+        "2018-12": {
+            "value": 6.42,
+            "origin": "pubblicato"
+        },
+        "2019-01": {
+            "value": 5.86,
+            "origin": "pubblicato"
+        },
+        "2019-02": {
+            "value": 3.84,
+            "origin": "pubblicato"
+        },
+        "2019-03": {
+            "value": 3.46,
+            "origin": "pubblicato"
+        },
+        "2019-04": {
+            "value": 4.18,
+            "origin": "pubblicato"
+        },
+        "2019-05": {
+            "value": 4.87,
+            "origin": "pubblicato"
+        },
+        "2019-06": {
+            "value": 5.21,
+            "origin": "pubblicato"
+        },
+        "2019-07": {
+            "value": 5.43,
+            "origin": "pubblicato"
+        },
+        "2019-08": {
+            "value": 4.7,
+            "origin": "pubblicato"
+        },
+        "2019-09": {
+            "value": 4.57,
+            "origin": "pubblicato"
+        },
+        "2019-10": {
+            "value": 4.1,
+            "origin": "pubblicato"
+        },
+        "2019-11": {
+            "value": 4.31,
+            "origin": "pubblicato"
+        },
+        "2019-12": {
+            "value": 4.33,
+            "origin": "pubblicato"
+        },
+        "2020-01": {
+            "value": 4.31,
+            "origin": "pubblicato"
+        },
+        "2020-02": {
+            "value": 4.57,
+            "origin": "pubblicato"
+        },
+        "2020-03": {
+            "value": 4.64,
+            "origin": "pubblicato"
+        },
+        "2020-04": {
+            "value": 3.66,
+            "origin": "pubblicato"
+        },
+        "2020-05": {
+            "value": 2.14,
+            "origin": "pubblicato"
+        },
+        "2020-06": {
+            "value": 0.37,
+            "origin": "pubblicato"
+        },
+        "2020-07": {
+            "value": 0.0,
+            "origin": "calcolato",
+            "diesel_price": 1.25559,
+            "price_month": "2020-05",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2020-08": {
+            "value": 0.0,
+            "origin": "calcolato",
+            "diesel_price": 1.2724600000000001,
+            "price_month": "2020-06",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2020-09": {
+            "value": 0.07,
+            "origin": "calcolato",
+            "diesel_price": 1.28958,
+            "price_month": "2020-07",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2020-10": {
+            "value": 0.0,
+            "origin": "calcolato",
+            "diesel_price": 1.28502,
+            "price_month": "2020-08",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2020-11": {
+            "value": 0.0,
+            "origin": "calcolato",
+            "diesel_price": 1.27081,
+            "price_month": "2020-09",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2020-12": {
+            "value": 0.0,
+            "origin": "calcolato",
+            "diesel_price": 1.2593299999999998,
+            "price_month": "2020-10",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2021-01": {
+            "value": 0.0,
+            "origin": "calcolato",
+            "diesel_price": 1.2614100000000001,
+            "price_month": "2020-11",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2021-02": {
+            "value": 0.33,
+            "origin": "calcolato",
+            "diesel_price": 1.30032,
+            "price_month": "2020-12",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2021-03": {
+            "value": 1.21,
+            "origin": "pubblicato"
+        },
+        "2021-04": {
+            "value": 2.26,
+            "origin": "pubblicato"
+        },
+        "2021-05": {
+            "value": 3.48,
+            "origin": "pubblicato"
+        },
+        "2021-06": {
+            "value": 3.51,
+            "origin": "pubblicato"
+        },
+        "2021-07": {
+            "value": 3.8,
+            "origin": "pubblicato"
+        },
+        "2021-08": {
+            "value": 4.36,
+            "origin": "pubblicato"
+        },
+        "2021-09": {
+            "value": 5.18,
+            "origin": "pubblicato"
+        },
+        "2021-10": {
+            "value": 5.11,
+            "origin": "pubblicato"
+        },
+        "2021-11": {
+            "value": 5.39,
+            "origin": "pubblicato"
+        },
+        "2021-12": {
+            "value": 7.07,
+            "origin": "pubblicato"
+        },
+        "2022-01": {
+            "value": 7.56,
+            "origin": "pubblicato"
+        },
+        "2022-02": {
+            "value": 7.07,
+            "origin": "pubblicato"
+        },
+        "2022-03": {
+            "value": 8.06,
+            "origin": "pubblicato"
+        },
+        "2022-04": {
+            "value": 10.12,
+            "origin": "pubblicato"
+        },
+        "2022-05": {
+            "value": 15.96,
+            "origin": "pubblicato"
+        },
+        "2022-06": {
+            "value": 11.25,
+            "origin": "pubblicato"
+        },
+        "2022-07": {
+            "value": 12.53,
+            "origin": "pubblicato"
+        },
+        "2022-08": {
+            "value": 16.0,
+            "origin": "pubblicato"
+        },
+        "2022-09": {
+            "value": 14.95,
+            "origin": "pubblicato"
+        },
+        "2022-10": {
+            "value": 11.65,
+            "origin": "pubblicato"
+        },
+        "2022-11": {
+            "value": 11.82,
+            "origin": "pubblicato"
+        },
+        "2022-12": {
+            "value": 13.07,
+            "origin": "pubblicato"
+        },
+        "2023-01": {
+            "value": 12.23,
+            "origin": "pubblicato"
+        },
+        "2023-02": {
+            "value": 9.83,
+            "origin": "pubblicato"
+        },
+        "2023-03": {
+            "value": 13.84,
+            "origin": "pubblicato"
+        },
+        "2023-04": {
+            "value": 13.05,
+            "origin": "pubblicato"
+        },
+        "2023-05": {
+            "value": 11.97,
+            "origin": "pubblicato"
+        },
+        "2023-06": {
+            "value": 10.79,
+            "origin": "pubblicato"
+        },
+        "2023-07": {
+            "value": 8.75,
+            "origin": "pubblicato"
+        },
+        "2023-08": {
+            "value": 9.12,
+            "origin": "pubblicato"
+        },
+        "2023-09": {
+            "value": 9.92,
+            "origin": "pubblicato"
+        },
+        "2023-10": {
+            "value": 12.76,
+            "origin": "calcolato",
+            "diesel_price": 1.8336700000000001,
+            "price_month": "2023-08",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2023-11": {
+            "value": 14.57,
+            "origin": "calcolato",
+            "diesel_price": 1.91108,
+            "price_month": "2023-09",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2023-12": {
+            "value": 14.09,
+            "origin": "calcolato",
+            "diesel_price": 1.89043,
+            "price_month": "2023-10",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-01": {
+            "value": 12.11,
+            "origin": "calcolato",
+            "diesel_price": 1.8058599999999998,
+            "price_month": "2023-11",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-02": {
+            "value": 10.56,
+            "origin": "calcolato",
+            "diesel_price": 1.73908,
+            "price_month": "2023-12",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-03": {
+            "value": 10.66,
+            "origin": "calcolato",
+            "diesel_price": 1.74353,
+            "price_month": "2024-01",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-04": {
+            "value": 12.31,
+            "origin": "calcolato",
+            "diesel_price": 1.81435,
+            "price_month": "2024-02",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-05": {
+            "value": 11.93,
+            "origin": "calcolato",
+            "diesel_price": 1.79772,
+            "price_month": "2024-03",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-06": {
+            "value": 11.93,
+            "origin": "calcolato",
+            "diesel_price": 1.7978800000000001,
+            "price_month": "2024-04",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-07": {
+            "value": 10.54,
+            "origin": "calcolato",
+            "diesel_price": 1.7385,
+            "price_month": "2024-05",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-08": {
+            "value": 9.9,
+            "origin": "calcolato",
+            "diesel_price": 1.71068,
+            "price_month": "2024-06",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-09": {
+            "value": 10.61,
+            "origin": "calcolato",
+            "diesel_price": 1.7413699999999999,
+            "price_month": "2024-07",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-10": {
+            "value": 9.49,
+            "origin": "calcolato",
+            "diesel_price": 1.6933,
+            "price_month": "2024-08",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-11": {
+            "value": 8.08,
+            "origin": "calcolato",
+            "diesel_price": 1.63274,
+            "price_month": "2024-09",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2024-12": {
+            "value": 8.1,
+            "origin": "calcolato",
+            "diesel_price": 1.63377,
+            "price_month": "2024-10",
+            "calculated_at": "2026-12-01T09:36:32+01:00"
+        },
+        "2025-01": {
+            "value": 8.32,
+            "origin": "pubblicato"
+        },
+        "2025-02": {
+            "value": 8.59,
+            "origin": "pubblicato"
+        },
+        "2025-03": {
+            "value": 9.96,
+            "origin": "pubblicato"
+        },
+        "2025-04": {
+            "value": 10.23,
+            "origin": "pubblicato"
+        },
+        "2025-05": {
+            "value": 9.19,
+            "origin": "pubblicato"
+        },
+        "2025-06": {
+            "value": 7.78,
+            "origin": "pubblicato"
+        },
+        "2025-07": {
+            "value": 7.07,
+            "origin": "pubblicato"
+        },
+        "2025-08": {
+            "value": 7.89,
+            "origin": "pubblicato"
+        },
+        "2025-09": {
+            "value": 8.73,
+            "origin": "pubblicato"
+        },
+        "2025-10": {
+            "value": 8.04,
+            "origin": "pubblicato"
+        },
+        "2025-11": {
+            "value": 8.14,
+            "origin": "pubblicato"
+        },
+        "2025-12": {
+            "value": 7.84,
+            "origin": "pubblicato"
+        },
+        "2026-01": {
+            "value": 9.22,
+            "origin": "pubblicato"
+        },
+        "2026-02": {
+            "value": 8.54,
+            "origin": "pubblicato"
+        },
+        "2026-03": {
+            "value": 8.84,
+            "origin": "pubblicato"
+        },
+        "2026-04": {
+            "value": 9.67,
+            "origin": "pubblicato"
+        },
+        "2026-05": {
+            "value": 16.35,
+            "origin": "pubblicato"
+        },
+        "2026-06": {
+            "value": 18.92,
+            "origin": "pubblicato"
+        },
+        "2026-07": {
+            "value": 16.81,
+            "origin": "pubblicato"
+        },
+        "2026-08": {
+            "value": 16.56,
+            "origin": "pubblicato"
+        },
+        "2026-09": {
+            "value": 17.27,
+            "origin": "pubblicato"
+        },
+        "2026-10": {
+            "value": 18.98,
+            "origin": "pubblicato"
+        },
+        "2026-11": {
+            "value": 22.42,
+            "origin": "pubblicato"
+        },
+        "2026-12": {
+            "value": 22.4,
+            "origin": "pubblicato"
+        }
+    }
+}

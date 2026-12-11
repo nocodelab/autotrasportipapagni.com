@@ -37,7 +37,6 @@ return [
     'footer' => [
         'company' => 'Azienda',
         'about' => 'Chi siamo',
-        'facilities' => 'Magazzini e infrastrutture',
         'fleet' => 'Parco mezzi',
         'why' => 'Perché sceglierci',
         'services' => 'Servizi',

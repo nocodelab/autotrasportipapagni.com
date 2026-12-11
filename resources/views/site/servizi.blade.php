@@ -204,7 +204,6 @@ h3{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.15;letter-spac
 .modes .ar{width:26px;height:25px;margin-top:auto;color:var(--navy-l);transition:color .5s,transform .8s var(--ease)}
 .modes li:last-child .ar{color:var(--red)}
 .modes li:hover .ar{color:var(--red);transform:translateX(7px)}
-.intl__more{display:flex;justify-content:flex-end;margin-top:clamp(14px,1.8vw,24px)}
 
 /* 5 · merce alimentare e ADR: solo i rimandi alla home */
 .inl{color:var(--navy);font-weight:500;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:2px;transition:color .2s}
@@ -277,7 +276,6 @@ h3{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.15;letter-spac
   .modes li{min-height:0;border-left:0}
   .modes li:nth-child(n+2){border-top:1px solid rgba(255,255,255,.2)}
   .modes .ar{width:20px;height:19px;margin-top:22px}
-  .intl__more{justify-content:flex-start}
   .cta{grid-template-columns:1fr}
   .contact{padding-bottom:230px}
   .contact__red{left:40px;bottom:44px}
@@ -355,7 +353,6 @@ h3{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.15;letter-spac
       <li class="rv" style="--d:.16s"><h3>{{ __('servizi.international.sea.title') }}</h3><p>{{ __('servizi.international.sea.text') }}</p><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></li>
       <li class="rv" style="--d:.24s"><h3>{{ __('servizi.international.air.title') }}</h3><p>{{ __('servizi.international.air.text') }}</p><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></li>
     </ul>
-    <p class="intl__more"><a class="tlink" href="{{ site_url('home') }}#europa"><span>{{ __('servizi.international.map_link') }}</span><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a></p>
   </div>
 </section>
 
@@ -369,7 +366,7 @@ h3{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.15;letter-spac
         <div class="row__nav"><button type="button" aria-label="{{ __('servizi.row.prev') }}" disabled><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></button><button type="button" aria-label="{{ __('servizi.row.next') }}"><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></button></div>
       </div>
       <ul class="row__track rv" style="--d:.08s">
-        <li class="card"><div class="ph"><img loading="lazy" src="{{ asset('img/corsia.webp') }}" alt="{{ __('servizi.support.storage.alt') }}" width="1500" height="998" draggable="false"></div><h3>{{ __('servizi.support.storage.title') }}</h3><p>{!! __('servizi.support.storage.text', ['link' => '<a class="inl" href="'.site_url('home').'#struttura">'.e(__('servizi.support.storage.link')).'</a>']) !!}</p></li>
+        <li class="card"><div class="ph"><img loading="lazy" src="{{ asset('img/corsia.webp') }}" alt="{{ __('servizi.support.storage.alt') }}" width="1500" height="998" draggable="false"></div><h3>{{ __('servizi.support.storage.title') }}</h3></li>
         <li class="card"><div class="ph"><img loading="lazy" src="{{ asset('img/carico.webp') }}" alt="{{ __('servizi.support.picking.alt') }}" width="1500" height="999" style="--pos:56% 50%" draggable="false"></div><h3>{{ __('servizi.support.picking.title') }}</h3><p>{{ __('servizi.support.picking.text') }}</p></li>
         <li class="card"><div class="ph"><img loading="lazy" src="{{ asset('img/operativo-pc.webp') }}" alt="{{ __('servizi.support.customer.alt') }}" width="1400" height="934" style="--pos:42% 50%" draggable="false"></div><h3>{{ __('servizi.support.customer.title') }}</h3><p>{{ __('servizi.support.customer.text') }}</p></li>
       </ul>
@@ -388,7 +385,6 @@ h3{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.15;letter-spac
     </div>
     <ul class="alist links why__r rv" style="--d:.1s">
       <li><a href="{{ site_url('parco-mezzi') }}#partenza">{{ __('servizi.goods.fleet') }} <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a></li>
-      <li><a href="{{ site_url('home') }}#struttura">{{ __('servizi.goods.facilities') }} <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a></li>
     </ul>
   </div>
 </section>

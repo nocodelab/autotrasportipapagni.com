@@ -37,7 +37,6 @@ return [
     'footer' => [
         'company' => 'Company',
         'about' => 'About us',
-        'facilities' => 'Warehouses and facilities',
         'fleet' => 'Fleet',
         'why' => 'Why choose us',
         'services' => 'Services',

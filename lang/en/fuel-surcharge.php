@@ -33,7 +33,7 @@ return [
     ],
 
     'history' => [
-        'title' => 'The road<br> so far.',
+        'title' => 'Fuel Surcharge<br> history',
         'lead' => 'Every Fuel Surcharge value since :year, by billing month.',
         'caption' => 'Fuel Surcharge by billing month, values in per cent',
         'year' => 'Year',

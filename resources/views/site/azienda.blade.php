@@ -155,10 +155,15 @@ h3{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.15;letter-spac
 .phero__media{position:absolute;inset:0;
   -webkit-mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.16) 12%,rgba(0,0,0,.72) 28%,#000 40%);mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.16) 12%,rgba(0,0,0,.72) 28%,#000 40%)}
 .phero__photo :is(img,video){width:100%;height:100%;object-fit:cover;object-position:50% 78%}
-/* video 04 (discesa del drone sulla sede): entra in dissolvenza sopra la foto e gira in ciclo; l'ultimo fotogramma
-   è la stessa inquadratura della foto, così a fine giro sfuma sulla foto senza stacco */
+/* due video in ciclo (discesa del drone sulla sede, poi sul deposito): ognuno entra in dissolvenza sopra l'altro;
+   .top tiene sopra quello che sta entrando */
 .phero__photo video{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.phero__photo video.top{z-index:1}
 .phero__photo video.on{opacity:1}
+
+/* fascia tra storia e valori: foto degli uffici affiancate a tutta larghezza, larghe in proporzione a --f */
+.strip{display:flex;height:clamp(210px,36vw,560px)}
+.strip .ph{flex:var(--f,1)}
 
 /* 2 · storia: la linea con freccia della brochure fa da asse del tempo e prosegue oltre il bordo destro */
 .story h2{margin-bottom:clamp(30px,4.4vw,64px)}
@@ -284,6 +289,9 @@ h3{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.15;letter-spac
   .hdr__logo img{height:40px}
   .hdr__act .btn{display:none}
   .phero__photo :is(img,video){object-position:56% 78%}
+  .strip{height:auto;flex-direction:column}
+  .strip .ph{flex:none;aspect-ratio:16/10}
+  .strip .ph:nth-child(2){display:none}
   .vg{--st:0px;--base:0px;grid-template-columns:1fr}
   .vg__h,.vg__col{grid-area:auto}
   .vg__h{margin-bottom:24px}
@@ -322,7 +330,8 @@ h3{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.15;letter-spac
     <div class="phero__media">
       <img src="{{ asset('img/sede-grande.webp') }}" alt="{{ __('azienda.hero.photo_alt') }}" width="1890" height="1082" fetchpriority="high">
       {{-- parte solo con JavaScript, non con «riduci movimento» né con risparmio dati --}}
-      <video muted playsinline preload="none" aria-hidden="true" data-lg="{{ asset('video/azienda-sede-1080.mp4') }}" data-sm="{{ asset('video/azienda-sede-720.mp4') }}"></video>
+      <video muted playsinline preload="none" aria-hidden="true" data-lg="{{ asset('video/azienda-sede-1080.mp4') }}" data-sm="{{ asset('video/azienda-sede-720.mp4') }}" data-first-lg="{{ asset('img/azienda-sede-inizio.webp') }}" data-first-sm="{{ asset('img/azienda-sede-inizio-720.webp') }}"></video>
+      <video muted playsinline preload="none" aria-hidden="true" data-lg="{{ asset('video/azienda-deposito-1080.mp4') }}" data-sm="{{ asset('video/azienda-deposito-720.mp4') }}"></video>
     </div>
   </div>
 </section>
@@ -358,6 +367,13 @@ h3{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.15;letter-spac
     </div>
   </div>
 </section>
+
+<!-- fascia di foto degli uffici: scrivania, direzione, riunione -->
+<div class="strip" id="uffici">
+  <figure class="ph" style="--f:1.5;--pos:56% 50%"><img loading="lazy" src="{{ asset('img/ufficio-scrivania.webp') }}" srcset="{{ asset('img/ufficio-scrivania-900.webp') }} 900w, {{ asset('img/ufficio-scrivania.webp') }} 1800w" sizes="(max-width:640px) 100vw, 45vw" alt="{{ __('azienda.offices.desk_alt') }}" width="1800" height="1200"></figure>
+  <figure class="ph" style="--f:.85;--pos:48% 50%"><img loading="lazy" src="{{ asset('img/ufficio-direzione.webp') }}" srcset="{{ asset('img/ufficio-direzione-900.webp') }} 900w, {{ asset('img/ufficio-direzione.webp') }} 1500w" sizes="(max-width:640px) 100vw, 30vw" alt="{{ __('azienda.offices.management_alt') }}" width="1500" height="1000"></figure>
+  <figure class="ph" style="--f:1.5;--pos:50% 55%"><img loading="lazy" src="{{ asset('img/ufficio-riunione.webp') }}" srcset="{{ asset('img/ufficio-riunione-900.webp') }} 900w, {{ asset('img/ufficio-riunione.webp') }} 1800w" sizes="(max-width:640px) 100vw, 45vw" alt="{{ __('azienda.offices.meeting_alt') }}" width="1800" height="1200"></figure>
+</div>
 
 <!-- 3 · VALORI -->
 <section class="sec sec--surface val" id="valori">
@@ -419,7 +435,6 @@ h3{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.15;letter-spac
     <div class="ss__card">
       <p><strong>Autotrasporti Papagni Leonardo S.r.l.</strong>Via dei Calafati, 1-1/A<br>70056 Molfetta (BA)</p>
       <div class="sede__links">
-        <a class="tlink" href="{{ site_url('home') }}#struttura"><span>{{ __('azienda.site.facilities') }}</span><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a>
         <a class="tlink" href="https://www.google.com/maps/search/?api=1&query=Via+dei+Calafati+1+Molfetta" target="_blank" rel="noopener"><span>{{ __('azienda.site.directions') }}</span><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a>
       </div>
     </div>
@@ -512,33 +527,49 @@ h3{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.15;letter-spac
   $('#yr').textContent = new Date().getFullYear();
 })();
 
-// apertura: il video della sede entra in dissolvenza quando è pronto e gira in ciclo. Per non avere lo stacco dalla
-// vista frontale (fine) a quella dall'alto (inizio), poco prima della fine il video sfuma sulla foto, che è la stessa
-// inquadratura dell'ultimo fotogramma, poi riparte da capo ed entra di nuovo in dissolvenza.
+// apertura: due video del drone in ciclo, prima la sede e poi il deposito. Il primo entra in dissolvenza quando è
+// pronto; poco prima della fine di ciascuno parte il successivo, che entra in dissolvenza sopra (stacco morbido).
+// Il successivo si scarica solo quando il precedente è partito. Finché il primo carica, sotto c'è il suo primo
+// fotogramma (vista dall'alto) al posto della foto frontale, così la dissolvenza d'ingresso non si nota.
 // Si ferma se l'apertura esce dallo schermo e riprende quando torna.
 (() => {
-  const v = document.querySelector('.phero__photo video');
-  if (!v || matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData) return;
+  const vids = [...document.querySelectorAll('.phero__photo video')];
+  if (!vids.length || matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData) return;
   const FADE = 1.2; // secondi, come la transizione nel CSS
-  let restarting = false, inView = true;
-  v.muted = true;
-  v.src = matchMedia('(max-width:900px)').matches ? v.dataset.sm : v.dataset.lg;
-  v.preload = 'auto';
-  v.addEventListener('playing', () => { if (!restarting) v.classList.add('on'); });
-  v.addEventListener('timeupdate', () => {
-    if (restarting || !v.duration || v.duration - v.currentTime > FADE) return;
-    restarting = true;
-    v.classList.remove('on');
-    setTimeout(() => {
-      v.currentTime = 0;
-      const done = () => { restarting = false; v.classList.add('on'); };
-      if (inView) v.play().catch(() => {}).finally(done); else done();
-    }, FADE * 1000);
+  const small = matchMedia('(max-width:900px)').matches;
+  const load = v => { if (!v.src) { v.src = small ? v.dataset.sm : v.dataset.lg; v.preload = 'auto'; } };
+  const img = vids[0].parentElement.querySelector('img');
+  img.src = small ? vids[0].dataset.firstSm : vids[0].dataset.firstLg;
+  let cur = 0, switching = false, inView = true;
+  vids.forEach(v => {
+    v.muted = true;
+    v.addEventListener('playing', () => {
+      if (v !== vids[cur]) return;
+      v.classList.add('on');
+      load(vids[(cur + 1) % vids.length]);
+    });
+    // il nuovo è del tutto visibile: quello sotto si ferma e si nasconde
+    v.addEventListener('transitionend', () => {
+      if (v !== vids[cur] || !v.classList.contains('on')) return;
+      vids.forEach(o => { if (o !== v) { o.pause(); o.classList.remove('on'); } });
+      switching = false;
+    });
+    v.addEventListener('timeupdate', () => {
+      if (v !== vids[cur] || switching || !v.duration || v.duration - v.currentTime > FADE) return;
+      switching = true;
+      cur = (cur + 1) % vids.length;
+      const next = vids[cur];
+      load(next);
+      vids.forEach(o => o.classList.toggle('top', o === next));
+      next.currentTime = 0;
+      if (inView) next.play().catch(() => {});
+    });
   });
+  load(vids[0]);
   new IntersectionObserver(([e]) => {
     inView = e.isIntersecting;
-    if (inView) v.play().catch(() => {}); else v.pause();
-  }).observe(v.closest('.phero__photo'));
+    if (inView) vids[cur].play().catch(() => {}); else vids.forEach(v => v.pause());
+  }).observe(img.closest('.phero__photo'));
 })();
 </script>
 @endsection

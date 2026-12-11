@@ -77,7 +77,6 @@ return [
             'title' => 'Air freight',
             'text' => 'Import and export shipments through international partners.',
         ],
-        'map_link' => 'See the routes on the map',
     ],
 
     'support' => [
@@ -85,8 +84,6 @@ return [
         'storage' => [
             'alt' => 'A reach truck between the warehouse racks',
             'title' => 'Storage and goods handling',
-            'text' => 'Our spaces are described under :link.',
-            'link' => 'Warehouses and facilities',
         ],
         'picking' => [
             'alt' => 'Loading a semi-trailer from the loading dock',
@@ -104,7 +101,6 @@ return [
         'title' => 'Food and ADR&nbsp;goods',
         'text' => 'The vehicles and the warehouse for these goods each have their own section.',
         'fleet' => 'Fleet',
-        'facilities' => 'Warehouses and facilities',
     ],
 
     'contact' => [

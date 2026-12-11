@@ -110,8 +110,7 @@ return [
         ],
         'food' => [
             'title' => 'Food products',
-            'text' => 'Vehicles suitable for HACCP transport. Our warehouse has a dedicated :link.',
-            'link' => 'food area',
+            'text' => 'Vehicles suitable for HACCP transport. Our warehouse has a dedicated food area.',
         ],
     ],
 

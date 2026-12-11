@@ -496,7 +496,7 @@ html:not(.js) .vx__b{grid-template-rows:1fr}
       <li class="rv"><h3>{{ __('parco-mezzi.checks.inspections.title') }}</h3><p>{{ __('parco-mezzi.checks.inspections.text') }}</p><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></li>
       <li class="rv" style="--d:.08s"><h3>{{ __('parco-mezzi.checks.drivers.title') }}</h3><p>{{ __('parco-mezzi.checks.drivers.text') }}</p><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></li>
       <li class="rv" style="--d:.16s"><h3>{{ __('parco-mezzi.checks.adr.title') }}</h3><p>{{ __('parco-mezzi.checks.adr.text') }}</p><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></li>
-      <li class="rv" style="--d:.24s"><h3>{{ __('parco-mezzi.checks.food.title') }}</h3><p>{!! __('parco-mezzi.checks.food.text', ['link' => '<a class="inl" href="'.site_url('home').'#struttura">'.e(__('parco-mezzi.checks.food.link')).'</a>']) !!}</p><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></li>
+      <li class="rv" style="--d:.24s"><h3>{{ __('parco-mezzi.checks.food.title') }}</h3><p>{{ __('parco-mezzi.checks.food.text') }}</p><svg class="ar" aria-hidden="true"><use href="#ar"/></svg></li>
     </ul>
   </div>
 </section>

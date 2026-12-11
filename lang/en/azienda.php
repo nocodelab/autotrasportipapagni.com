@@ -42,6 +42,12 @@ return [
         ],
     ],
 
+    'offices' => [
+        'desk_alt' => 'An office employee on the phone at her desk',
+        'management_alt' => 'The owner on the phone in his office',
+        'meeting_alt' => 'A meeting around the management table',
+    ],
+
     'values' => [
         'title' => 'Our<br>values',
         'reliability' => [
@@ -70,7 +76,6 @@ return [
     'site' => [
         'photo_alt' => 'The Molfetta headquarters from above, with the warehouse and the yard',
         'title' => 'Where the road<br>begins.',
-        'facilities' => 'Warehouses and facilities',
         'directions' => 'Get directions',
     ],
 

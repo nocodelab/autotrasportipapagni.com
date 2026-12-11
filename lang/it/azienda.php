@@ -42,6 +42,12 @@ return [
         ],
     ],
 
+    'offices' => [
+        'desk_alt' => 'Un’impiegata degli uffici al telefono alla sua scrivania',
+        'management_alt' => 'Il titolare al telefono nel suo ufficio',
+        'meeting_alt' => 'Una riunione intorno al tavolo della direzione',
+    ],
+
     'values' => [
         'title' => 'I nostri<br>valori',
         'reliability' => [
@@ -70,7 +76,6 @@ return [
     'site' => [
         'photo_alt' => 'La sede di Molfetta vista dall’alto, con il magazzino e il piazzale',
         'title' => 'Dove la strada<br>comincia.',
-        'facilities' => 'Magazzini e infrastrutture',
         'directions' => 'Apri le indicazioni',
     ],
 

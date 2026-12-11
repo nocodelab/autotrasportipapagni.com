@@ -10,7 +10,7 @@
         <img src="{{ asset('img/logo.svg') }}" alt="Autotrasporti Papagni Leonardo S.r.l." width="293" height="72" loading="lazy">
         <p>Autotrasporti Papagni Leonardo S.r.l.<br>Via dei Calafati, 1-1/A, 70056 Molfetta (BA)</p>
       </div>
-      <div><h4>{{ __('site.footer.company') }}</h4><ul><li><a href="{{ site_url('azienda') }}">{{ __('site.footer.about') }}</a></li><li><a href="{{ $home }}#struttura">{{ __('site.footer.facilities') }}</a></li><li><a href="{{ site_url('parco-mezzi') }}">{{ __('site.footer.fleet') }}</a></li><li><a href="{{ $home }}#perche">{{ __('site.footer.why') }}</a></li></ul></div>
+      <div><h4>{{ __('site.footer.company') }}</h4><ul><li><a href="{{ site_url('azienda') }}">{{ __('site.footer.about') }}</a></li><li><a href="{{ site_url('parco-mezzi') }}">{{ __('site.footer.fleet') }}</a></li><li><a href="{{ $home }}#perche">{{ __('site.footer.why') }}</a></li></ul></div>
       <div><h4>{{ __('site.footer.services') }}</h4><ul><li><a href="{{ $home }}#distribuzione">{{ __('site.footer.distribution') }}</a></li><li><a href="{{ $servizi }}#nazionale">{{ __('site.footer.national') }}</a></li><li><a href="{{ $servizi }}#internazionali">{{ __('site.footer.international') }}</a></li><li><a href="{{ $servizi }}#supporto">{{ __('site.footer.support') }}</a></li></ul></div>
       <div><h4>{{ __('site.footer.clients') }}</h4><ul><li><a href="https://coral.acoinformatica.it/Papagni/" target="_blank" rel="noopener">{{ __('site.footer.tracking') }}</a></li><li><a href="{{ site_url('fuel-surcharge') }}"{!! $page === 'fuel-surcharge' ? ' aria-current="page"' : '' !!}>{{ __('site.footer.fuel_surcharge') }}</a></li><li><a href="{{ $quoteUrl }}">{{ __('site.footer.quotes') }}</a></li></ul></div>
     </div>

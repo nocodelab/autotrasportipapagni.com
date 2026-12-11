@@ -110,8 +110,7 @@ return [
         ],
         'food' => [
             'title' => 'Merce alimentare',
-            'text' => 'Mezzi idonei al trasporto HACCP. In magazzino c’è un’:link dedicata.',
-            'link' => 'area alimentare',
+            'text' => 'Mezzi idonei al trasporto HACCP. In magazzino c’è un’area alimentare dedicata.',
         ],
     ],
 

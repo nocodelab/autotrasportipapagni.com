@@ -77,7 +77,6 @@ return [
             'title' => 'Aereo',
             'text' => 'Spedizioni in import ed export tramite partner internazionali.',
         ],
-        'map_link' => 'Guarda le direttrici sulla mappa',
     ],
 
     'support' => [
@@ -85,8 +84,6 @@ return [
         'storage' => [
             'alt' => 'Carrello retrattile tra le scaffalature del magazzino',
             'title' => 'Deposito e gestione merci',
-            'text' => 'Gli spazi sono descritti in :link.',
-            'link' => 'Magazzini e infrastrutture',
         ],
         'picking' => [
             'alt' => 'Carico di un semirimorchio dalla ribalta',
@@ -104,7 +101,6 @@ return [
         'title' => 'Merce alimentare e&nbsp;ADR',
         'text' => 'Mezzi e magazzino per queste merci hanno ciascuno la propria sezione.',
         'fleet' => 'Parco mezzi',
-        'facilities' => 'Magazzini e infrastrutture',
     ],
 
     'contact' => [

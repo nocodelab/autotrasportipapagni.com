@@ -33,7 +33,7 @@ return [
     ],
 
     'history' => [
-        'title' => 'La strada<br> fatta fin qui.',
+        'title' => 'Storico<br> Fuel Surcharge',
         'lead' => 'Tutti i valori del Fuel Surcharge dal :year, per mese di fatturazione.',
         'caption' => 'Fuel Surcharge per mese di fatturazione, valori in percentuale',
         'year' => 'Anno',

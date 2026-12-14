@@ -8,6 +8,7 @@ use Filament\Tables\Table;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\RateLimiter;
+use Illuminate\Support\Facades\URL;
 use Illuminate\Support\Facades\View;
 use Illuminate\Support\ServiceProvider;
 
@@ -26,6 +27,11 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        // in produzione il sito è solo HTTPS: URL sempre in https://, anche se il proxy non lo dice
+        if ($this->app->isProduction()) {
+            URL::forceScheme('https');
+        }
+
         // tabelle del backend: 25 righe per pagina, filtri applicati subito
         Table::configureUsing(fn (Table $table) => $table
             ->defaultPaginationPageOption(25)

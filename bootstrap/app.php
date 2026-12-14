@@ -14,7 +14,13 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        //
+        // davanti c'è Cloudflare, che parla con l'origine in HTTP: senza fidarsi del proxy Laravel
+        // crede di essere in http:// (URL generati in http → mixed content) e vede l'IP di Cloudflare
+        // al posto di quello del visitatore (limite dei moduli contatti). L'host resta quello della richiesta.
+        $middleware->trustProxies(
+            at: '*',
+            headers: Request::HEADER_X_FORWARDED_FOR | Request::HEADER_X_FORWARDED_PORT | Request::HEADER_X_FORWARDED_PROTO,
+        );
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         // indirizzi inesistenti: la 404 del sito, nella lingua e nella variante dell'indirizzo
